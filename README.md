@@ -1,6 +1,6 @@
 # StandTogetherSDK
 
-Make your own characters for Stand Together, the co-op mod for Gunman Contracts - Stand Alone.
+Make your own avatars for Stand Together, the co-op mod for Gunman Contracts - Stand Alone.
 
 ## Install
 
