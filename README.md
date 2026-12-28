@@ -11,7 +11,7 @@ You need [Git](https://git-scm.com) and Unity 6000.0.41f1, the same version the 
 3. Paste this:
 
 ```
-https://github.com/YOURNAME/StandTogetherSDK.git
+https://github.com/TheGlonker/StandTogetherSDK.git
 ```
 
 ## Make an avatar
