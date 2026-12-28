@@ -11,7 +11,7 @@ You need [Git](https://git-scm.com) and Unity 6000.0.41f1, the same version the 
 3. Paste this:
 
 ```
-https://github.com/TheGlonker/StandTogetherSDK.git
+https://github.com/YOURNAME/StandTogetherSDK.git
 ```
 
 ## Make an avatar
@@ -20,7 +20,7 @@ https://github.com/TheGlonker/StandTogetherSDK.git
 2. Open **Stand Together > Avatar Maker**.
 3. Drop the model in and give it a name.
 4. Press **Build and install**.
-5. In the game, pick it under **Multiplayer > Character**. The mirror in the Range shows how it looks.
+5. In the game, pick it under **Multiplayer > Player > Avatar**. The mirror in the Range shows how it looks.
 
 Size, direction, ground height and materials are fixed for you. If bones are missing, try **Find the bones for me**, or add a skeleton at [mixamo.com](https://www.mixamo.com).
 
