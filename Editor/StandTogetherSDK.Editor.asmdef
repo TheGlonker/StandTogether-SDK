@@ -1,0 +1,6 @@
+{
+  "name": "StandTogetherSDK.Editor",
+  "includePlatforms": [
+    "Editor"
+  ]
+}
