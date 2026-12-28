@@ -1,0 +1,14 @@
+{
+  "name": "com.glonker.standtogethersdk",
+  "version": "1.0.0",
+  "displayName": "StandTogetherSDK",
+  "description": "Make your own characters for Stand Together, the co-op mod for Gunman Contracts - Stand Alone.",
+  "unity": "6000.0",
+  "unityRelease": "41f1",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.4"
+  },
+  "author": {
+    "name": "Glonker"
+  }
+}
