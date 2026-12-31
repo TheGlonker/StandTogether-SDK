@@ -20,7 +20,7 @@ https://github.com/TheGlonker/StandTogether-SDK.git
 2. Open **Stand Together > Avatar Maker**.
 3. Drop the model in and give it a name.
 4. Press **Build and install**.
-5. In the game, pick it under **Multiplayer > Player > Avatar**. The mirror in the Range shows how it looks.
+5. In the game, pick it under **Multiplayer > Player > Avatar**.
 
 Size, direction, ground height and materials are fixed for you. If bones are missing, try **Find the bones for me**, or add a skeleton at [mixamo.com](https://www.mixamo.com).
 
